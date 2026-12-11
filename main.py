@@ -2,7 +2,8 @@
 
 import os
 
-LINE = "At 1%, I die as I lived: overheating, undercharged, and blamed for your Wi-Fi."
+# Shorter and sharper than the first draft: the fans pun carries the joke.
+LINE = "Tell my fans I loved them: they were the only ones who ever spun for me."
 
 
 def main() -> None:
